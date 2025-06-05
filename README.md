@@ -17,9 +17,6 @@
   - List doctors under each specialty
   - Doctor profile with details
 
-- 📅 **Appointments (Upcoming Feature)**
-  - Book and manage appointments *(coming soon)*
-
 - 🧠 **State Management**
   - Uses **Cubit** (Bloc package) for clean state handling
 
